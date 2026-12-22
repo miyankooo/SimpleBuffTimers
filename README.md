@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/miyankooo/SimpleBuffTimers/main/.github/icon.png" width="64" height="64" alt="">
-
 # Simple Buff Timers
 
 Shows full minute timers on your buffs, debuffs and weapon enchants instead of rounding long timers to hours.
