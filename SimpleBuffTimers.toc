@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Simple Buff Timers
+## Notes: Shows full minute timers on player buffs, debuffs and weapon enchants instead of rounding to hours.
+## Author: miyanko
+## Version: @project-version@
+## Category: User Interface
+## IconTexture: 609811
+
+SimpleBuffTimers.lua
