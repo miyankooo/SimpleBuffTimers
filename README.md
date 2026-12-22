@@ -1,27 +1,30 @@
 # Simple Buff Timers
 
-Shows full minute timers on your buffs, debuffs and weapon enchants instead of rounding long timers to hours.
+Shows the exact minutes left on your buffs, debuffs and weapon enchants instead of rounding to hours.
 
-- Displays buffs like 120m and 116m instead of 2h
-- Covers player buffs, debuffs, consolidated buffs and temporary weapon enchants
-- Keeps Blizzard's native smooth low-time flash animation
-- Adds a 2 px gap between each icon and its timer for cleaner spacing
+- Shows 120m and 116m instead of 2h
+- Covers buffs, debuffs and temporary weapon enchants
+- Keeps Blizzard's own buff bar
 
 ## Why use it
 
-- Always see exact minutes left on flasks, elixirs, food and two-hour buffs
-- Zero lag or stutter when buffs under 31 seconds start flashing
-- Keeps Blizzard's own buff bar, tooltips, right-click cancel and Edit Mode untouched
-- Nothing to set up and no extra menus
+- Know when to rebuff. See the exact minutes left on flasks, elixirs, food and long buffs.
+- Looks like Blizzard built it. Icons, tooltips and right-click cancel stay the same.
+- Nothing to set up. It works from the moment you log in.
 
 ## Features
 
-- Shows seconds under 90 seconds (89s down to 0s) in white, matching Blizzard's warning threshold
-- Shows full minutes from 90 seconds up to 24 hours (2m up to 1440m) in yellow
-- Shows days from 24 hours onward (1d and up) so long timers still fit under each icon
-- Keeps the 2 px spacing in every Edit Mode growth direction
+- Full minutes from 90 seconds up to 24 hours, in yellow
+- Seconds below 90 seconds, in white
+- Days from 24 hours on, so long timers still fit under the icon
+- A small gap between each icon and its timer, so the time is easier to read
+
+## Quick start
+
+1. Log in on any character
+2. Read the time left under each buff, debuff and weapon enchant
 
 ## Good to know
 
-- Follows the game's Buff Durations setting, so hiding timers in Options hides them here too
-- Edit Mode preview icons stay unchanged while you arrange your buff bar
+- If you see no timers, turn on Buff Durations in the game's Options
+- The sample icons in Edit Mode keep Blizzard's timers
