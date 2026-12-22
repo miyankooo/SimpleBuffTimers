@@ -5,5 +5,6 @@
 ## Version: @project-version@
 ## Category: User Interface
 ## IconTexture: 609811
+## X-Curse-Project-ID: 1894393
 
 SimpleBuffTimers.lua
